@@ -71,11 +71,14 @@ const thinh = {
 
 ## 🚀 Featured projects
 
-<!-- ✏️ EDIT: thay REPO-1, REPO-2, REPO-3 bằng tên repo thật -->
+<!-- ✏️ EDIT: sửa tên, mô tả, link repo cho từng project -->
 <div align="center">
 
-<a href="https://github.com/HuynhthinhLouis/REPO-1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HuynhthinhLouis&repo=REPO-1&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=06b6d4&text_color=c9d1d9" /></a>
-<a href="https://github.com/HuynhthinhLouis/REPO-2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HuynhthinhLouis&repo=REPO-2&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=06b6d4&text_color=c9d1d9" /></a>
+| Project | Mô tả | Công nghệ |
+|:--|:--|:--|
+| [**Tên project 1**](https://github.com/HuynhthinhLouis/REPO-1) | Mô tả ngắn về project | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| [**Tên project 2**](https://github.com/HuynhthinhLouis/REPO-2) | Mô tả ngắn về project | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**Tên project 3**](https://github.com/HuynhthinhLouis/REPO-3) | Mô tả ngắn về project | ![HTML](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square&logo=html5&logoColor=white) |
 
 </div>
 
@@ -85,26 +88,14 @@ const thinh = {
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=HuynhthinhLouis&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=06b6d4&text_color=c9d1d9&ring_color=a78bfa" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HuynhthinhLouis&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&text_color=c9d1d9" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=HuynhthinhLouis&theme=tokyonight&hide_border=true&background=0f0c29&ring=a78bfa&fire=06b6d4&currStreakLabel=a78bfa" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HuynhthinhLouis&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=06b6d4&area=true&area_color=7c3aed&hide_border=true" width="95%" />
-
-</div>
-
-<br/>
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=HuynhthinhLouis&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=12" />
 
 </div>
 
