@@ -69,21 +69,6 @@ const thinh = {
 
 <br/>
 
-## 🚀 Featured projects
-
-<!-- ✏️ EDIT: sửa tên, mô tả, link repo cho từng project -->
-<div align="center">
-
-| Project | Mô tả | Công nghệ |
-|:--|:--|:--|
-| [**Tên project 1**](https://github.com/HuynhthinhLouis/REPO-1) | Mô tả ngắn về project | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
-| [**Tên project 2**](https://github.com/HuynhthinhLouis/REPO-2) | Mô tả ngắn về project | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| [**Tên project 3**](https://github.com/HuynhthinhLouis/REPO-3) | Mô tả ngắn về project | ![HTML](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square&logo=html5&logoColor=white) |
-
-</div>
-
-<br/>
-
 ## 📊 GitHub analytics
 
 <div align="center">
