@@ -1,39 +1,36 @@
 <!-- ============================================================
-  🕹️  RETRO ARCADE PROFILE README  —  HuynhthinhLouis
-  Tìm các dòng có đánh dấu  ✏️ EDIT  để đổi thành thông tin của bạn.
+  🕹️  RETRO ARCADE PROFILE README  —  Thịnh (HuynhthinhLouis)
+  Các dòng có đánh dấu  ✏️ EDIT  là chỗ bạn cần đổi thành thông tin thật.
 ============================================================ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=HUYNH%20THINH%20LOUIS&fontSize=44&fontColor=39ff14&fontAlignY=38&desc=%E2%96%B6%20PRESS%20START%20TO%20CONTINUE&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=THINH%20%7C%20UIT&fontSize=54&fontColor=39ff14&fontAlignY=38&desc=%E2%96%B6%20PRESS%20START%20TO%20CONTINUE&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
 
 <a href="https://github.com/HuynhthinhLouis">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=700&height=50&lines=%3E+LOADING+PLAYER+1...;%3E+LEVEL+UP+EVERY+DAY;%3E+CODE.+PLAY.+REPEAT.;%3E+INSERT+COIN+TO+COLLABORATE" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=760&height=50&lines=%3E+LOADING+PLAYER+1...;%3E+SOFTWARE+ENGINEERING+%40+UIT;%3E+C%2B%2B+%7C+PYTHON+%7C+HTML+%7C+CSS;%3E+CODE.+PLAY.+REPEAT." alt="typing" />
 </a>
 
 <br/>
 
-![Player](https://img.shields.io/badge/PLAYER-1-ff2e97?style=for-the-badge&labelColor=0d0221)
-![Status](https://img.shields.io/badge/STATUS-ONLINE-39ff14?style=for-the-badge&labelColor=0d0221)
-![Level](https://img.shields.io/badge/LEVEL-∞-00f0ff?style=for-the-badge&labelColor=0d0221)
-![Profile Views](https://komarev.com/ghpvc/?username=HuynhthinhLouis&label=HI-SCORE&color=ff2e97&style=for-the-badge&labelColor=0d0221)
+![Player](https://img.shields.io/badge/PLAYER-THỊNH-ff2e97?style=for-the-badge&labelColor=0d0221)
+![Class](https://img.shields.io/badge/CLASS-SE_STUDENT-00f0ff?style=for-the-badge&labelColor=0d0221)
+![Guild](https://img.shields.io/badge/GUILD-UIT-39ff14?style=for-the-badge&labelColor=0d0221)
+![Profile Views](https://komarev.com/ghpvc/?username=HuynhthinhLouis&label=HI-SCORE&color=ffd300&style=for-the-badge&labelColor=0d0221)
 
 </div>
 
 <br/>
 
 ```text
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║   ██╗  ██╗██╗   ██╗██╗   ██╗███╗   ██╗██╗  ██╗              ║
-║   ██║  ██║██║   ██║╚██╗ ██╔╝████╗  ██║██║  ██║              ║
-║   ███████║██║   ██║ ╚████╔╝ ██╔██╗ ██║███████║              ║
-║   ██╔══██║██║   ██║  ╚██╔╝  ██║╚██╗██║██╔══██║              ║
-║   ██║  ██║╚██████╔╝   ██║   ██║ ╚████║██║  ██║              ║
-║   ╚═╝  ╚═╝ ╚═════╝    ╚═╝   ╚═╝  ╚═══╝╚═╝  ╚═╝              ║
-║                                                              ║
-║            ★  1UP  ★   READY PLAYER ONE   ★  1UP  ★         ║
-╚══════════════════════════════════════════════════════════════╝
+ ████████╗██╗  ██╗██╗███╗   ██╗██╗  ██╗
+ ╚══██╔══╝██║  ██║██║████╗  ██║██║  ██║
+    ██║   ███████║██║██╔██╗ ██║███████║
+    ██║   ██╔══██║██║██║╚██╗██║██╔══██║
+    ██║   ██║  ██║██║██║ ╚████║██║  ██║
+    ╚═╝   ╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝
+
+        ★  1UP  ★  READY PLAYER ONE  ★  1UP  ★
 ```
 
 ---
@@ -42,30 +39,35 @@
 
 <table>
 <tr>
-<td width="60%">
+<td width="62%">
 
 ```yaml
-NAME     : Huynh Thinh Louis
-CLASS    : Developer            # ✏️ EDIT: Student / Full-stack / Data...
-GUILD    : Your University/Company   # ✏️ EDIT
-LOCATION : Ho Chi Minh City, VN      # ✏️ EDIT
-QUEST    : Building cool things & learning every day
+NAME     : Thịnh (Huynh Thinh Louis)
+CLASS    : Software Engineering Student
+GUILD    : UIT - University of Information Technology, VNU-HCM
+SKILLS   : HTML, CSS, C++, Python ...
+QUEST    : Build cool things & level up every day
 WEAPON   : Curiosity + Coffee ☕
+ACCESSORY: 🤓 Glasses (+10 INT)
 ```
 
 </td>
-<td width="40%" align="center">
+<td width="38%" align="center">
 
 ```text
-   ▄▄▄▄▄▄▄▄▄
-  █ ▀▄ ▄▀ █
-  █  ◉   ◉ █
-  █   ▀▀▀  █
-   ▀█▄▄▄█▀
-   ▄▀█████▀▄
-  █ ▀█████▀ █
-    █▀   ▀█
+      ▄▄▄▄▄▄▄▄▄▄▄
+     █▀▀▀▀▀▀▀▀▀▀▀█
+     █ ╭━━━╮ ╭━━━╮ █
+    ━█━┫ ◉ ┣━┫ ◉ ┣━█━
+     █ ╰━━━╯ ╰━━━╯ █
+     █    ╰───╯    █
+      ▀█▄▄▄▄▄▄▄█▀
+    ▄▀███████████▀▄
+   █  ▀█████████▀  █
+        █▀     ▀█
 ```
+
+**🤓 PLAYER 1**
 
 </td>
 </tr>
@@ -79,13 +81,16 @@ WEAPON   : Curiosity + Coffee ☕
 
 | STAT | LEVEL | |
 |:--|:--|:--|
-| 💻 **CODING**     | `██████████░░` 85% | ✏️ EDIT |
+| ⚙️ **C++**        | `██████████░░` 85% | main weapon |
+| 🐍 **PYTHON**     | `██████████░░` 85% | |
+| 🌐 **HTML / CSS** | `███████████░` 90% | |
 | 🧠 **LEARNING**   | `████████████` 100% | always on |
 | 🐛 **DEBUGGING**  | `█████████░░░` 75% | |
 | ☕ **CAFFEINE**   | `███████████░` 95% | |
-| 🎮 **GAMING**     | `██████████░░` 80% | |
 
 </div>
+
+> ✏️ **EDIT:** chỉnh % theo ý bạn, đây chỉ là con số mẫu.
 
 ---
 
@@ -95,19 +100,15 @@ WEAPON   : Curiosity + Coffee ☕
 
 **⚔️ Weapons (Languages)**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,html,css&theme=dark" alt="languages" />
+<img src="https://skillicons.dev/icons?i=cpp,py,html,css,js&theme=dark" alt="languages" />
 
-**🛡️ Armor (Frameworks & Tools)**
+**🛡️ Armor (Tools)**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,git,github,docker,linux,vscode&theme=dark" alt="tools" />
-
-**🧪 Potions (Database & Cloud)**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase&theme=dark" alt="db" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="tools" />
 
 </div>
 
-> ✏️ **EDIT:** đổi danh sách trong `?i=...` theo công nghệ bạn dùng. Xem tất cả icon tại [skillicons.dev](https://skillicons.dev).
+> ✏️ Thêm đồ mới vào túi bằng cách sửa `?i=...` (ví dụ `java,react,nodejs,mysql`). Xem danh sách icon tại [skillicons.dev](https://skillicons.dev).
 
 ---
 
@@ -126,7 +127,7 @@ WEAPON   : Curiosity + Coffee ☕
 
 <div align="center">
 
-<!-- ✏️ EDIT: thay bằng repo thật của bạn -->
+<!-- ✏️ EDIT: thay REPO-1, REPO-2 bằng tên repo thật -->
 <a href="https://github.com/HuynhthinhLouis/REPO-1">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=HuynhthinhLouis&repo=REPO-1&theme=synthwave&hide_border=true&bg_color=0d0221&title_color=39ff14&icon_color=ff2e97&text_color=00f0ff" alt="repo 1" />
 </a>
@@ -157,7 +158,6 @@ WEAPON   : Curiosity + Coffee ☕
 
 <div align="center">
 
-<!-- Cần bật GitHub Action snake (hướng dẫn ở cuối file) -->
 <img src="https://raw.githubusercontent.com/HuynhthinhLouis/HuynhthinhLouis/output/github-snake-dark.svg" alt="snake" width="100%" />
 
 </div>
@@ -175,7 +175,7 @@ WEAPON   : Curiosity + Coffee ☕
 
 </div>
 
-> ✏️ **EDIT:** thay `your-email@example.com`, `your-id` bằng link thật của bạn.
+> ✏️ **EDIT:** thay `your-email@example.com` và `your-id` bằng link thật của bạn.
 
 ---
 
@@ -196,8 +196,8 @@ WEAPON   : Curiosity + Coffee ☕
 <!--
 ==================== HƯỚNG DẪN SETUP ====================
 
-1) Tạo repo tên TRÙNG username:  HuynhthinhLouis/HuynhthinhLouis
-   (public) rồi dán file này vào README.md
+1) Tạo repo public tên TRÙNG username:  HuynhthinhLouis/HuynhthinhLouis
+   rồi dán file này vào README.md
 
 2) Bật Snake animation (tuỳ chọn):
    Tạo file .github/workflows/snake.yml với nội dung:
