@@ -1,195 +1,184 @@
 <!-- ============================================================
-  🕹️  RETRO ARCADE PROFILE README  —  Thịnh (HuynhthinhLouis)
-  Các dòng có đánh dấu  ✏️ EDIT  là chỗ bạn cần đổi thành thông tin thật.
+  🕹️  RETRO ARCADE PROFILE  —  Thịnh (HuynhthinhLouis)
+  Tìm  ✏️ EDIT  để chỉnh các phần còn là mẫu.
 ============================================================ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=THINH%20%7C%20UIT&fontSize=54&fontColor=39ff14&fontAlignY=38&desc=%E2%96%B6%20PRESS%20START%20TO%20CONTINUE&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:3a0ca3,100:0d0221&height=240&section=header&text=THINH&fontSize=80&fontColor=39ff14&fontAlignY=36&stroke=ff2e97&strokeWidth=2&desc=%E2%80%A2%20SOFTWARE%20ENGINEERING%20%40%20UIT%20%E2%80%A2&descSize=16&descColor=00f0ff&descAlignY=62&animation=fadeIn" width="100%" alt="header" />
 
 <a href="https://github.com/HuynhthinhLouis">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=760&height=50&lines=%3E+LOADING+PLAYER+1...;%3E+SOFTWARE+ENGINEERING+%40+UIT;%3E+C%2B%2B+%7C+PYTHON+%7C+HTML+%7C+CSS;%3E+CODE.+PLAY.+REPEAT." alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=800&height=45&lines=%3E+PLAYER+1+CONNECTED...;%3E+C%2B%2B+%7C+PYTHON+%7C+HTML+%7C+CSS;%3E+LEVELING+UP+EVERY+DAY;%3E+INSERT+COIN+TO+COLLABORATE" alt="typing" />
 </a>
 
-<br/>
+<br/><br/>
 
-![Player](https://img.shields.io/badge/PLAYER-THỊNH-ff2e97?style=for-the-badge&labelColor=0d0221)
-![Class](https://img.shields.io/badge/CLASS-SE_STUDENT-00f0ff?style=for-the-badge&labelColor=0d0221)
-![Guild](https://img.shields.io/badge/GUILD-UIT-39ff14?style=for-the-badge&labelColor=0d0221)
-![Profile Views](https://komarev.com/ghpvc/?username=HuynhthinhLouis&label=HI-SCORE&color=ffd300&style=for-the-badge&labelColor=0d0221)
+<img src="https://img.shields.io/badge/PLAYER-TH%E1%BB%8ANH-ff2e97?style=for-the-badge&labelColor=0d0221" />
+<img src="https://img.shields.io/badge/CLASS-SE%20STUDENT-00f0ff?style=for-the-badge&labelColor=0d0221" />
+<img src="https://img.shields.io/badge/GUILD-UIT-39ff14?style=for-the-badge&labelColor=0d0221" />
+<img src="https://img.shields.io/badge/STATUS-ONLINE-ffd300?style=for-the-badge&labelColor=0d0221" />
+<img src="https://komarev.com/ghpvc/?username=HuynhthinhLouis&label=HI-SCORE&color=7209b7&style=for-the-badge&labelColor=0d0221" />
+
+<br/><br/>
+
+<a href="mailto:th0848724@gmail.com"><img src="https://img.shields.io/badge/EMAIL-th0848724%40gmail.com-ff2e97?style=flat-square&logo=gmail&logoColor=white&labelColor=0d0221" /></a>
+<a href="https://facebook.com/thinht2008"><img src="https://img.shields.io/badge/FACEBOOK-thinht2008-00f0ff?style=flat-square&logo=facebook&logoColor=white&labelColor=0d0221" /></a>
+<a href="https://github.com/HuynhthinhLouis"><img src="https://img.shields.io/badge/GITHUB-HuynhthinhLouis-39ff14?style=flat-square&logo=github&logoColor=white&labelColor=0d0221" /></a>
 
 </div>
 
 <br/>
 
-```text
- ████████╗██╗  ██╗██╗███╗   ██╗██╗  ██╗
- ╚══██╔══╝██║  ██║██║████╗  ██║██║  ██║
-    ██║   ███████║██║██╔██╗ ██║███████║
-    ██║   ██╔══██║██║██║╚██╗██║██╔══██║
-    ██║   ██║  ██║██║██║ ╚████║██║  ██║
-    ╚═╝   ╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2e97,50:39ff14,100:00f0ff&height=3" width="100%" />
 
-        ★  1UP  ★  READY PLAYER ONE  ★  1UP  ★
-```
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:ff2e97,100:7209b7&height=70&section=header&text=PLAYER%20SELECT&fontSize=26&fontColor=ffffff&animation=twinkling" width="60%" />
+</div>
 
----
-
-## 👾 &nbsp;`PLAYER SELECT`
-
-<table>
+<table align="center">
 <tr>
-<td width="62%">
-
-```yaml
-NAME     : Thịnh (Huynh Thinh Louis)
-CLASS    : Software Engineering Student
-GUILD    : UIT - University of Information Technology, VNU-HCM
-SKILLS   : HTML, CSS, C++, Python ...
-QUEST    : Build cool things & level up every day
-WEAPON   : Curiosity + Coffee ☕
-ACCESSORY: 🤓 Glasses (+10 INT)
-```
-
-</td>
-<td width="38%" align="center">
+<td align="center" width="38%">
 
 ```text
-      ▄▄▄▄▄▄▄▄▄▄▄
-     █▀▀▀▀▀▀▀▀▀▀▀█
-     █ ╭━━━╮ ╭━━━╮ █
-    ━█━┫ ◉ ┣━┫ ◉ ┣━█━
-     █ ╰━━━╯ ╰━━━╯ █
-     █    ╰───╯    █
-      ▀█▄▄▄▄▄▄▄█▀
-    ▄▀███████████▀▄
-   █  ▀█████████▀  █
-        █▀     ▀█
+     ▄▄▄▄▄▄▄▄▄▄▄
+    █▀▀▀▀▀▀▀▀▀▀▀█
+    █ ╭━━━╮ ╭━━━╮ █
+   ━█━┫ ◉ ┣━┫ ◉ ┣━█━
+    █ ╰━━━╯ ╰━━━╯ █
+    █    ╰───╯    █
+     ▀█▄▄▄▄▄▄▄█▀
+   ▄▀███████████▀▄
+  █  ▀█████████▀  █
+       █▀     ▀█
 ```
 
 **🤓 PLAYER 1**
+<br/>`♥ ♥ ♥`
+
+</td>
+<td width="62%">
+
+```yaml
+NAME      : Thịnh (Huynh Thinh Louis)
+CLASS     : Software Engineering Student
+GUILD     : UIT — University of Information Technology
+SKILLS    : C++ · Python · HTML · CSS
+QUEST     : Build cool things, learn every day
+WEAPON    : Curiosity + Coffee ☕
+ACCESSORY : 🤓 Glasses  (+10 INT)
+```
 
 </td>
 </tr>
 </table>
 
----
-
-## 📊 &nbsp;`PLAYER STATS`
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2e97,50:39ff14,100:00f0ff&height=3" width="100%" />
 
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:00f0ff,100:3a0ca3&height=70&section=header&text=PLAYER%20STATS&fontSize=26&fontColor=ffffff&animation=twinkling" width="60%" />
 
-| STAT | LEVEL | |
-|:--|:--|:--|
-| ⚙️ **C++**        | `██████████░░` 85% | main weapon |
-| 🐍 **PYTHON**     | `██████████░░` 85% | |
-| 🌐 **HTML / CSS** | `███████████░` 90% | |
-| 🧠 **LEARNING**   | `████████████` 100% | always on |
-| 🐛 **DEBUGGING**  | `█████████░░░` 75% | |
-| ☕ **CAFFEINE**   | `███████████░` 95% | |
+| STAT | LEVEL | POWER |
+|:--|:--|--:|
+| ⚙️ **C++** | `█████████░░░` | **85%** |
+| 🐍 **PYTHON** | `█████████░░░` | **85%** |
+| 🌐 **HTML / CSS** | `██████████░░` | **90%** |
+| 🐛 **DEBUGGING** | `████████░░░░` | **75%** |
+| 🧠 **LEARNING** | `████████████` | **100%** |
+| ☕ **CAFFEINE** | `███████████░` | **95%** |
+
+<sub>✏️ EDIT: con số chỉ là mẫu, bạn tự chỉnh nhé.</sub>
 
 </div>
 
-> ✏️ **EDIT:** chỉnh % theo ý bạn, đây chỉ là con số mẫu.
-
----
-
-## 🎒 &nbsp;`INVENTORY` — Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2e97,50:39ff14,100:00f0ff&height=3" width="100%" />
 
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:39ff14,100:00a86b&height=70&section=header&text=INVENTORY&fontSize=26&fontColor=0d0221&animation=twinkling" width="60%" />
 
-**⚔️ Weapons (Languages)**
+**⚔️ Weapons**
 
-<img src="https://skillicons.dev/icons?i=cpp,py,html,css,js&theme=dark" alt="languages" />
+<img src="https://skillicons.dev/icons?i=cpp,py,html,css,js&theme=dark" />
 
-**🛡️ Armor (Tools)**
+**🛡️ Armor**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
+
+<sub>✏️ EDIT: thêm đồ vào túi bằng cách sửa <code>?i=...</code> — xem icon tại <a href="https://skillicons.dev">skillicons.dev</a></sub>
 
 </div>
 
-> ✏️ Thêm đồ mới vào túi bằng cách sửa `?i=...` (ví dụ `java,react,nodejs,mysql`). Xem danh sách icon tại [skillicons.dev](https://skillicons.dev).
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2e97,50:39ff14,100:00f0ff&height=3" width="100%" />
 
----
-
-## 🗺️ &nbsp;`QUEST LOG` — Projects
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:ffd300,100:ff8800&height=70&section=header&text=QUEST%20LOG&fontSize=26&fontColor=0d0221&animation=twinkling" width="60%" />
+</div>
 
 ```text
-┌──────────────────────────────────────────────────────────┐
-│ ▶ QUEST 01 : [Tên project]             STATUS: ██ DONE   │
-│   └─ Mô tả ngắn project của bạn                          │
-│ ▶ QUEST 02 : [Tên project]             STATUS: ▓▓ ACTIVE │
-│   └─ Mô tả ngắn project của bạn                          │
-│ ▶ QUEST 03 : [Tên project]             STATUS: ░░ LOCKED │
-│   └─ Ý tưởng sắp làm                                     │
-└──────────────────────────────────────────────────────────┘
+┌───────────────────────────────────────────────────────────┐
+│  ▶ QUEST 01 · [Tên project]              ██ COMPLETE      │
+│     └─ Mô tả ngắn về project                              │
+│  ▶ QUEST 02 · [Tên project]              ▓▓ IN PROGRESS   │
+│     └─ Mô tả ngắn về project                              │
+│  ▶ QUEST 03 · [Tên project]              ░░ LOCKED        │
+│     └─ Ý tưởng sắp làm                                    │
+└───────────────────────────────────────────────────────────┘
 ```
 
 <div align="center">
 
 <!-- ✏️ EDIT: thay REPO-1, REPO-2 bằng tên repo thật -->
-<a href="https://github.com/HuynhthinhLouis/REPO-1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=HuynhthinhLouis&repo=REPO-1&theme=synthwave&hide_border=true&bg_color=0d0221&title_color=39ff14&icon_color=ff2e97&text_color=00f0ff" alt="repo 1" />
-</a>
-<a href="https://github.com/HuynhthinhLouis/REPO-2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=HuynhthinhLouis&repo=REPO-2&theme=synthwave&hide_border=true&bg_color=0d0221&title_color=39ff14&icon_color=ff2e97&text_color=00f0ff" alt="repo 2" />
-</a>
+<a href="https://github.com/HuynhthinhLouis/REPO-1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HuynhthinhLouis&repo=REPO-1&theme=synthwave&hide_border=true&bg_color=0d0221&title_color=39ff14&icon_color=ff2e97&text_color=00f0ff" /></a>
+<a href="https://github.com/HuynhthinhLouis/REPO-2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HuynhthinhLouis&repo=REPO-2&theme=synthwave&hide_border=true&bg_color=0d0221&title_color=39ff14&icon_color=ff2e97&text_color=00f0ff" /></a>
 
 </div>
 
----
-
-## 🏆 &nbsp;`HIGH SCORES`
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2e97,50:39ff14,100:00f0ff&height=3" width="100%" />
 
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:ff2e97,100:ffd300&height=70&section=header&text=HIGH%20SCORES&fontSize=26&fontColor=0d0221&animation=twinkling" width="60%" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=HuynhthinhLouis&show_icons=true&theme=synthwave&hide_border=true&bg_color=0d0221&title_color=39ff14&icon_color=ff2e97&text_color=00f0ff&ring_color=39ff14" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HuynhthinhLouis&layout=compact&theme=synthwave&hide_border=true&bg_color=0d0221&title_color=39ff14&text_color=00f0ff" alt="top langs" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=HuynhthinhLouis&show_icons=true&theme=synthwave&hide_border=true&bg_color=0d0221&title_color=39ff14&icon_color=ff2e97&text_color=00f0ff&ring_color=39ff14" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HuynhthinhLouis&layout=compact&theme=synthwave&hide_border=true&bg_color=0d0221&title_color=39ff14&text_color=00f0ff" />
+
+<img src="https://streak-stats.demolab.com?user=HuynhthinhLouis&theme=synthwave&hide_border=true&background=0d0221&ring=39ff14&fire=ff2e97&currStreakLabel=00f0ff" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=HuynhthinhLouis&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=12" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HuynhthinhLouis&bg_color=0d0221&color=39ff14&line=ff2e97&point=00f0ff&area=true&area_color=ff2e97&hide_border=true" width="95%" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2e97,50:39ff14,100:00f0ff&height=3" width="100%" />
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:39ff14,100:3a0ca3&height=70&section=header&text=SNAKE.EXE&fontSize=26&fontColor=ffffff&animation=twinkling" width="60%" />
+
+<img src="https://raw.githubusercontent.com/HuynhthinhLouis/HuynhthinhLouis/output/github-snake-dark.svg" width="100%" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2e97,50:39ff14,100:00f0ff&height=3" width="100%" />
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:00f0ff,100:ff2e97&height=70&section=header&text=MULTIPLAYER&fontSize=26&fontColor=ffffff&animation=twinkling" width="60%" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=HuynhthinhLouis&theme=synthwave&hide_border=true&background=0d0221&ring=39ff14&fire=ff2e97&currStreakLabel=00f0ff" alt="streak" />
+<a href="mailto:th0848724@gmail.com"><img src="https://img.shields.io/badge/✉%20EMAIL-th0848724@gmail.com-ff2e97?style=for-the-badge&labelColor=0d0221" /></a>
+<a href="https://facebook.com/thinht2008"><img src="https://img.shields.io/badge/FACEBOOK-thinht2008-00f0ff?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0d0221" /></a>
+<a href="https://github.com/HuynhthinhLouis"><img src="https://img.shields.io/badge/GITHUB-HuynhthinhLouis-39ff14?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0221" /></a>
 
-</div>
-
----
-
-## 🐍 &nbsp;`SNAKE.EXE` — Contribution Arcade
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/HuynhthinhLouis/HuynhthinhLouis/output/github-snake-dark.svg" alt="snake" width="100%" />
-
-</div>
-
----
-
-## 📡 &nbsp;`MULTIPLAYER` — Connect With Me
-
-<div align="center">
-
-<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/EMAIL-ff2e97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0221" /></a>
-<a href="https://www.linkedin.com/in/your-id"><img src="https://img.shields.io/badge/LINKEDIN-00f0ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0221" /></a>
-<a href="https://facebook.com/your-id"><img src="https://img.shields.io/badge/FACEBOOK-39ff14?style=for-the-badge&logo=facebook&logoColor=black&labelColor=0d0221" /></a>
-<a href="https://github.com/HuynhthinhLouis"><img src="https://img.shields.io/badge/GITHUB-ffd300?style=for-the-badge&logo=github&logoColor=black&labelColor=0d0221" /></a>
-
-</div>
-
-> ✏️ **EDIT:** thay `your-email@example.com` và `your-id` bằng link thật của bạn.
-
----
-
-<div align="center">
+<br/><br/>
 
 ```text
- ┌────────────────────────────────────┐
- │   ♥ ♥ ♥    GAME  OVER?    ♥ ♥ ♥    │
- │      ▶ CONTINUE?   [ 9 ... ]       │
- │      PRESS ANY KEY TO COLLABORATE  │
- └────────────────────────────────────┘
+ ┌──────────────────────────────────────┐
+ │    ♥ ♥ ♥     GAME  OVER?     ♥ ♥ ♥   │
+ │       ▶ CONTINUE?   [ 9 ... ]        │
+ │    PRESS ANY KEY TO COLLABORATE      │
+ └──────────────────────────────────────┘
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:3a0ca3,100:0d0221&height=120&section=footer" width="100%" />
 
 </div>
 
@@ -200,7 +189,7 @@ ACCESSORY: 🤓 Glasses (+10 INT)
    rồi dán file này vào README.md
 
 2) Bật Snake animation (tuỳ chọn):
-   Tạo file .github/workflows/snake.yml với nội dung:
+   Tạo file .github/workflows/snake.yml:
 
    name: Generate Snake
    on:
